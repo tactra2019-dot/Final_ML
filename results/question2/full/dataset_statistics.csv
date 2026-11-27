@@ -1,0 +1,7 @@
+label,original_valid,excluded,test,train,validation
+cardboard,403,0,60,282,61
+glass,501,3,81,342,75
+metal,410,1,62,286,61
+paper,594,0,88,419,87
+plastic,482,2,73,336,71
+trash,137,0,20,96,21

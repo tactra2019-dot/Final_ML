@@ -1,0 +1,180 @@
+{
+  "selection": {
+    "mode": "full",
+    "selected_architecture": "basic",
+    "selected_cnn": "augmentation",
+    "representative_seed": 17,
+    "seed_policy": "first configured seed fixed before validation",
+    "cnn_ranking": "mean validation macro F1 descending, then cross-entropy ascending",
+    "traditional_ranking": "validation macro F1 descending, then accuracy descending",
+    "holdout_policy": "evaluate frozen representatives of all three architectures, both augmentation variants, and both validation-selected traditional models",
+    "preprocessing": {
+      "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+      ],
+      "image_size": 128,
+      "resize": "Pillow bilinear RGB with EXIF orientation",
+      "normalization": "Rescaling in saved CNN",
+      "hog": {
+        "image_size": 96,
+        "orientations": 9,
+        "pixels_per_cell": [
+          12,
+          12
+        ],
+        "cells_per_block": [
+          2,
+          2
+        ]
+      }
+    },
+    "frozen_models": {
+      "basic": {
+        "path": "models/question2/full/basic_seed17.keras",
+        "sha256": "dd97ba2c4cfa13b7e2786d66887016ea63c82192e3cb95bca644165bfbf8f138"
+      },
+      "deep": {
+        "path": "models/question2/full/deep_seed17.keras",
+        "sha256": "31a761bd68a3c74df4521a15203602320be006022d803eb1fa54812c1cd5c508"
+      },
+      "regularized": {
+        "path": "models/question2/full/regularized_seed17.keras",
+        "sha256": "dddacf532aead3987e87bb7b2ec00c042eea8c2a6e7c0cb17f7a5cd82431af06"
+      },
+      "augmentation": {
+        "path": "models/question2/full/augmentation_seed17.keras",
+        "sha256": "842c90840e3e252ebd2e0fb64356c82134a59d7f33202340baf29e00aa937c8f"
+      },
+      "augmentation_schedule": {
+        "path": "models/question2/full/augmentation_schedule_seed17.keras",
+        "sha256": "f6f66aae6cbe8a4aa5b53603fb7e512f143cf496cd47da863fe198d1f99f3999"
+      },
+      "svm": {
+        "path": "models/question2/full/svm_10.joblib",
+        "sha256": "36d4be4857b9d1b29765d5fbfecd5781b2bc2df4d957520ec97e43d178236ec7"
+      },
+      "random_forest": {
+        "path": "models/question2/full/random_forest_1.joblib",
+        "sha256": "e45cc5428a6eb5c05be305af9e0a5c31df13a9c1208cd75d8862b02813a6baa2"
+      }
+    }
+  },
+  "comparison": [
+    {
+      "accuracy": 0.5598958333333334,
+      "macro_precision": 0.5921434407096172,
+      "macro_recall": 0.5284375294986824,
+      "macro_f1": 0.5364755085298154,
+      "weighted_f1": 0.5467591161100231,
+      "cross_entropy": 1.1698655220053251,
+      "split": "trashnet_test",
+      "model": "basic",
+      "family": "CNN",
+      "parameters": 8408902,
+      "training_seconds": 157.77472480002325,
+      "inference_ms_per_sample": 2.0517872396036787,
+      "feature_extraction_ms_per_sample": null,
+      "samples": 384
+    },
+    {
+      "accuracy": 0.5442708333333334,
+      "macro_precision": 0.4788092785449032,
+      "macro_recall": 0.47605351728443,
+      "macro_f1": 0.46119872479564766,
+      "weighted_f1": 0.520552889133807,
+      "cross_entropy": 1.0786257590331056,
+      "split": "trashnet_test",
+      "model": "deep",
+      "family": "CNN",
+      "parameters": 110534,
+      "training_seconds": 149.82667270000093,
+      "inference_ms_per_sample": 2.595975520913877,
+      "feature_extraction_ms_per_sample": null,
+      "samples": 384
+    },
+    {
+      "accuracy": 0.5494791666666666,
+      "macro_precision": 0.653731230153031,
+      "macro_recall": 0.4912751556083908,
+      "macro_f1": 0.5019419742727875,
+      "weighted_f1": 0.5465734020106853,
+      "cross_entropy": 1.249934371045563,
+      "split": "trashnet_test",
+      "model": "regularized",
+      "family": "CNN",
+      "parameters": 111206,
+      "training_seconds": 256.3870934000006,
+      "inference_ms_per_sample": 2.9538755208401803,
+      "feature_extraction_ms_per_sample": null,
+      "samples": 384
+    },
+    {
+      "accuracy": 0.6692708333333334,
+      "macro_precision": 0.7356012651827792,
+      "macro_recall": 0.6032640937781607,
+      "macro_f1": 0.6136558481967659,
+      "weighted_f1": 0.6550999788901802,
+      "cross_entropy": 0.9577142603766945,
+      "split": "trashnet_test",
+      "model": "augmentation",
+      "family": "CNN",
+      "parameters": 8408902,
+      "training_seconds": 161.1293502000044,
+      "inference_ms_per_sample": 2.0018179687516144,
+      "feature_extraction_ms_per_sample": null,
+      "samples": 384
+    },
+    {
+      "accuracy": 0.6484375,
+      "macro_precision": 0.6687562125363474,
+      "macro_recall": 0.6063311962855342,
+      "macro_f1": 0.6218280709899119,
+      "weighted_f1": 0.644152022544548,
+      "cross_entropy": 0.9578408420596972,
+      "split": "trashnet_test",
+      "model": "augmentation_schedule",
+      "family": "CNN",
+      "parameters": 8408902,
+      "training_seconds": 171.16887699998915,
+      "inference_ms_per_sample": 2.0078671874822853,
+      "feature_extraction_ms_per_sample": null,
+      "samples": 384
+    },
+    {
+      "accuracy": 0.6692708333333334,
+      "macro_precision": 0.6937586217282612,
+      "macro_recall": 0.6606393657033173,
+      "macro_f1": 0.67038422338478,
+      "weighted_f1": 0.6661569058627911,
+      "split": "trashnet_test",
+      "model": "svm",
+      "family": "traditional",
+      "parameters": null,
+      "training_seconds": 3.900561699992977,
+      "inference_ms_per_sample": 1.7429744790812645,
+      "feature_extraction_ms_per_sample": 3.390639843776929,
+      "samples": 384
+    },
+    {
+      "accuracy": 0.671875,
+      "macro_precision": 0.7234360730296236,
+      "macro_recall": 0.6104761403498332,
+      "macro_f1": 0.6207032143501319,
+      "weighted_f1": 0.6613668779956042,
+      "cross_entropy": 1.1512653160503235,
+      "split": "trashnet_test",
+      "model": "random_forest",
+      "family": "traditional",
+      "parameters": null,
+      "training_seconds": 2.224376199999824,
+      "inference_ms_per_sample": 0.24402838547151381,
+      "feature_extraction_ms_per_sample": 3.390639843776929,
+      "samples": 384
+    }
+  ]
+}

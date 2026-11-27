@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.24719101123595505,
+  "macro_precision": 0.0965909090909091,
+  "macro_recall": 0.16495951614476637,
+  "macro_f1": 0.071631046958338,
+  "weighted_f1": 0.10562954413730069,
+  "cross_entropy": 1.705649020279536,
+  "split": "development_quick_holdout",
+  "model": "augmentation_schedule",
+  "family": "CNN",
+  "parameters": 8408902,
+  "training_seconds": 9.063205600017682,
+  "inference_ms_per_sample": 2.0123737827571255,
+  "inference_protocol": {
+    "batch_size": 32,
+    "input": "pre-resized RGB arrays"
+  },
+  "feature_extraction_ms_per_sample": null,
+  "samples": 267
+}

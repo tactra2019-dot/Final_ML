@@ -1,0 +1,51 @@
+{
+  "selection": {
+    "mode": "full",
+    "validation_ranking": "mean validation accuracy descending, then data cross-entropy ascending",
+    "checkpoint": "minimum validation objective loss; L1/L2 objective includes penalty",
+    "representative_seed": 17,
+    "seed_policy": "first configured seed fixed before validation",
+    "optimizer": "rmsprop",
+    "regularization": "dropout",
+    "frozen_models": {
+      "main": {
+        "path": "models/question1/full/optimizer_rmsprop_seed17.keras",
+        "sha256": "3acd288fd3ab88679f63558b085879e3d0c3d9cf088d8ff869c25aeb712ad7b0"
+      },
+      "regularization": {
+        "path": "models/question1/full/regularization_dropout_seed17.keras",
+        "sha256": "dcaf33495510203e439f243c8890130cd500a6bba61faf04014f7f8e63b514e4"
+      }
+    }
+  },
+  "evaluation": {
+    "main": {
+      "accuracy": 0.9761,
+      "macro_precision": 0.9763136561260441,
+      "macro_recall": 0.9759913894067509,
+      "macro_f1": 0.9760690479026953,
+      "weighted_f1": 0.9761326609975794,
+      "cross_entropy": 0.07806264983418994,
+      "model": "rmsprop",
+      "split": "official_mnist_test",
+      "seed": 17,
+      "inference_ms_per_sample": 0.02236918000271544,
+      "inference_batch_size": 128,
+      "samples": 10000
+    },
+    "regularization": {
+      "accuracy": 0.939,
+      "macro_precision": 0.939081567834837,
+      "macro_recall": 0.9377525719657289,
+      "macro_f1": 0.9380548153172799,
+      "weighted_f1": 0.938812884972883,
+      "cross_entropy": 0.22697686159768155,
+      "model": "dropout",
+      "split": "official_mnist_test",
+      "seed": 17,
+      "inference_ms_per_sample": 0.02696739000384696,
+      "inference_batch_size": 128,
+      "samples": 10000
+    }
+  }
+}

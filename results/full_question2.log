@@ -1,0 +1,142 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795768159.915160   25224 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795768164.053548   25224 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:From D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+Training basic_seed17
+  basic_seed17 01: val loss 1.5392, accuracy 0.3112
+  basic_seed17 02: val loss 1.3610, accuracy 0.5213
+  basic_seed17 03: val loss 1.2057, accuracy 0.5505
+  basic_seed17 04: val loss 1.1194, accuracy 0.6064
+  basic_seed17 05: val loss 1.1689, accuracy 0.5957
+  basic_seed17 06: val loss 1.2277, accuracy 0.6197
+  basic_seed17 07: val loss 1.3416, accuracy 0.6090
+  basic_seed17 08: val loss 1.5658, accuracy 0.6011
+  basic_seed17 09: val loss 1.8725, accuracy 0.6144
+  basic_seed17 10: val loss 1.9444, accuracy 0.5532
+  basic_seed17 11: val loss 2.1154, accuracy 0.5931
+  basic_seed17 12: val loss 2.1581, accuracy 0.6011
+Training basic_seed31
+  basic_seed31 01: val loss 1.4127, accuracy 0.3803
+  basic_seed31 02: val loss 1.2053, accuracy 0.5479
+  basic_seed31 03: val loss 1.2789, accuracy 0.5372
+  basic_seed31 04: val loss 1.0973, accuracy 0.5984
+  basic_seed31 05: val loss 1.2207, accuracy 0.5638
+  basic_seed31 06: val loss 1.1516, accuracy 0.6197
+  basic_seed31 07: val loss 1.1638, accuracy 0.6223
+  basic_seed31 08: val loss 1.4455, accuracy 0.5878
+  basic_seed31 09: val loss 1.4261, accuracy 0.6277
+  basic_seed31 10: val loss 1.5973, accuracy 0.6170
+  basic_seed31 11: val loss 1.6995, accuracy 0.5984
+  basic_seed31 12: val loss 1.7519, accuracy 0.6144
+Training deep_seed17
+  deep_seed17 01: val loss 1.6751, accuracy 0.2234
+  deep_seed17 02: val loss 1.6261, accuracy 0.3564
+  deep_seed17 03: val loss 1.4225, accuracy 0.4229
+  deep_seed17 04: val loss 1.3489, accuracy 0.4415
+  deep_seed17 05: val loss 1.3338, accuracy 0.4707
+  deep_seed17 06: val loss 1.2005, accuracy 0.5479
+  deep_seed17 07: val loss 1.2026, accuracy 0.5479
+  deep_seed17 08: val loss 1.3788, accuracy 0.4255
+  deep_seed17 09: val loss 1.2045, accuracy 0.5372
+  deep_seed17 10: val loss 1.0702, accuracy 0.5931
+  deep_seed17 11: val loss 1.1727, accuracy 0.5426
+  deep_seed17 12: val loss 0.9968, accuracy 0.6064
+Training deep_seed31
+  deep_seed31 01: val loss 1.5387, accuracy 0.3404
+  deep_seed31 02: val loss 1.4358, accuracy 0.4149
+  deep_seed31 03: val loss 1.4798, accuracy 0.3431
+  deep_seed31 04: val loss 1.6273, accuracy 0.3245
+  deep_seed31 05: val loss 1.4381, accuracy 0.3830
+  deep_seed31 06: val loss 1.2977, accuracy 0.4840
+  deep_seed31 07: val loss 1.1898, accuracy 0.5691
+  deep_seed31 08: val loss 1.1401, accuracy 0.5691
+  deep_seed31 09: val loss 1.2012, accuracy 0.5106
+  deep_seed31 10: val loss 1.2402, accuracy 0.5027
+  deep_seed31 11: val loss 1.1200, accuracy 0.5665
+  deep_seed31 12: val loss 1.3992, accuracy 0.4202
+Training regularized_seed17
+  regularized_seed17 01: val loss 1.7877, accuracy 0.2021
+  regularized_seed17 02: val loss 1.9049, accuracy 0.1995
+  regularized_seed17 03: val loss 1.8988, accuracy 0.2952
+  regularized_seed17 04: val loss 2.0510, accuracy 0.2979
+  regularized_seed17 05: val loss 2.1173, accuracy 0.2074
+  regularized_seed17 06: val loss 1.7327, accuracy 0.3511
+  regularized_seed17 07: val loss 1.5853, accuracy 0.3803
+  regularized_seed17 08: val loss 2.0543, accuracy 0.4362
+  regularized_seed17 09: val loss 1.3205, accuracy 0.5133
+  regularized_seed17 10: val loss 1.2862, accuracy 0.5665
+  regularized_seed17 11: val loss 1.6572, accuracy 0.4043
+  regularized_seed17 12: val loss 2.0428, accuracy 0.4335
+Training regularized_seed31
+  regularized_seed31 01: val loss 1.7699, accuracy 0.1862
+  regularized_seed31 02: val loss 1.8220, accuracy 0.2261
+  regularized_seed31 03: val loss 1.8556, accuracy 0.1915
+  regularized_seed31 04: val loss 1.9248, accuracy 0.3324
+  regularized_seed31 05: val loss 2.0505, accuracy 0.2766
+  regularized_seed31 06: val loss 1.9417, accuracy 0.2872
+  regularized_seed31 07: val loss 1.5057, accuracy 0.4468
+  regularized_seed31 08: val loss 1.9213, accuracy 0.3803
+  regularized_seed31 09: val loss 1.8675, accuracy 0.4415
+  regularized_seed31 10: val loss 2.8314, accuracy 0.3564
+  regularized_seed31 11: val loss 1.1670, accuracy 0.5665
+  regularized_seed31 12: val loss 2.2515, accuracy 0.2899
+Training augmentation_seed17
+  augmentation_seed17 01: val loss 1.7137, accuracy 0.2580
+  augmentation_seed17 02: val loss 1.3009, accuracy 0.5106
+  augmentation_seed17 03: val loss 1.3330, accuracy 0.5080
+  augmentation_seed17 04: val loss 1.1661, accuracy 0.5532
+  augmentation_seed17 05: val loss 1.2029, accuracy 0.5426
+  augmentation_seed17 06: val loss 1.0804, accuracy 0.5904
+  augmentation_seed17 07: val loss 1.0751, accuracy 0.5771
+  augmentation_seed17 08: val loss 1.1417, accuracy 0.5798
+  augmentation_seed17 09: val loss 1.0785, accuracy 0.5904
+  augmentation_seed17 10: val loss 1.1387, accuracy 0.5612
+  augmentation_seed17 11: val loss 0.9506, accuracy 0.6915
+  augmentation_seed17 12: val loss 0.9779, accuracy 0.6543
+Training augmentation_seed31
+  augmentation_seed31 01: val loss 1.5155, accuracy 0.3670
+  augmentation_seed31 02: val loss 1.2600, accuracy 0.5160
+  augmentation_seed31 03: val loss 1.2947, accuracy 0.4601
+  augmentation_seed31 04: val loss 1.0809, accuracy 0.6064
+  augmentation_seed31 05: val loss 1.2050, accuracy 0.5266
+  augmentation_seed31 06: val loss 1.1908, accuracy 0.5505
+  augmentation_seed31 07: val loss 1.1330, accuracy 0.5824
+  augmentation_seed31 08: val loss 1.0443, accuracy 0.5931
+  augmentation_seed31 09: val loss 1.0373, accuracy 0.6223
+  augmentation_seed31 10: val loss 0.9153, accuracy 0.6596
+  augmentation_seed31 11: val loss 0.9567, accuracy 0.6489
+  augmentation_seed31 12: val loss 1.1305, accuracy 0.5957
+Training augmentation_schedule_seed17
+  augmentation_schedule_seed17 01: val loss 1.7137, accuracy 0.2580
+  augmentation_schedule_seed17 02: val loss 1.3009, accuracy 0.5106
+  augmentation_schedule_seed17 03: val loss 1.3330, accuracy 0.5080
+  augmentation_schedule_seed17 04: val loss 1.1661, accuracy 0.5532
+  augmentation_schedule_seed17 05: val loss 1.2029, accuracy 0.5426
+  augmentation_schedule_seed17 06: val loss 1.0804, accuracy 0.5904
+  augmentation_schedule_seed17 07: val loss 1.0751, accuracy 0.5771
+  augmentation_schedule_seed17 08: val loss 1.1417, accuracy 0.5798
+  augmentation_schedule_seed17 09: val loss 1.0785, accuracy 0.5904
+  augmentation_schedule_seed17 10: val loss 0.9572, accuracy 0.6250
+  augmentation_schedule_seed17 11: val loss 0.9569, accuracy 0.6250
+  augmentation_schedule_seed17 12: val loss 0.9601, accuracy 0.6489
+Training augmentation_schedule_seed31
+  augmentation_schedule_seed31 01: val loss 1.5155, accuracy 0.3670
+  augmentation_schedule_seed31 02: val loss 1.2600, accuracy 0.5160
+  augmentation_schedule_seed31 03: val loss 1.2947, accuracy 0.4601
+  augmentation_schedule_seed31 04: val loss 1.0809, accuracy 0.6064
+  augmentation_schedule_seed31 05: val loss 1.2050, accuracy 0.5266
+  augmentation_schedule_seed31 06: val loss 1.1908, accuracy 0.5505
+  augmentation_schedule_seed31 07: val loss 1.0514, accuracy 0.6197
+  augmentation_schedule_seed31 08: val loss 1.0152, accuracy 0.6090
+  augmentation_schedule_seed31 09: val loss 0.9337, accuracy 0.6676
+  augmentation_schedule_seed31 10: val loss 0.9412, accuracy 0.6809
+  augmentation_schedule_seed31 11: val loss 0.9962, accuracy 0.6516
+  augmentation_schedule_seed31 12: val loss 0.9842, accuracy 0.6489
+Resumed svm_1
+Resumed svm_10
+Resumed random_forest_1
+Resumed random_forest_3
+Question 2 full: augmentation accuracy 0.6693, macro F1 0.6137

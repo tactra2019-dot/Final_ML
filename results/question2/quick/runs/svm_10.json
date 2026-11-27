@@ -1,0 +1,46 @@
+{
+  "signature": "c9e6b6d234f8b8c48041e2c984b9fb3b1e72d4ca1ad49b231d3cf52d84fe57bb",
+  "settings": {
+    "data": "de3a113f478486aa20a453a4ef8f99475dbfd382e997ff87bb64a7af1efdc5d3",
+    "method": "svm",
+    "setting": 10,
+    "hog": {
+      "image_size": 96,
+      "orientations": 9,
+      "pixels_per_cell": [
+        12,
+        12
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ]
+    },
+    "trees": 200,
+    "seed": 17,
+    "sklearn": "1.9.1",
+    "color_bins_per_channel": 16,
+    "implementation": 1
+  },
+  "files": [
+    "3f2df8dc03eab3ddfc6d94ea5ae51520d00c27e7059ac469427a4000d178ed38"
+  ],
+  "metrics": {
+    "model": "svm",
+    "setting": 10,
+    "seed": 17,
+    "training_seconds": 0.08968410000670701,
+    "feature_dimensions": 1812,
+    "train_accuracy": 1.0,
+    "train_macro_precision": 1.0,
+    "train_macro_recall": 1.0,
+    "train_macro_f1": 1.0,
+    "train_weighted_f1": 1.0,
+    "validation_accuracy": 0.6040268456375839,
+    "validation_macro_precision": 0.6374902874902876,
+    "validation_macro_recall": 0.5519194348866517,
+    "validation_macro_f1": 0.5661739525093868,
+    "validation_weighted_f1": 0.5952631666407544,
+    "generalization_gap": 0.3959731543624161
+  }
+}

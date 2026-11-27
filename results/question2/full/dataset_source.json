@@ -1,0 +1,26 @@
+{
+  "project": "https://github.com/garythung/trashnet",
+  "download_url": "https://raw.githubusercontent.com/garythung/trashnet/master/data/dataset-resized.zip",
+  "archive_sha256": "0bf472790f8b20e5c950d5b5012a9d38af0d3392efd65f8ce171334fc16b07c2",
+  "citation": "Gary Thung and Mindy Yang, Classification of Trash for Recyclability Status, Stanford CS229, 2016.",
+  "repository_license": "MIT",
+  "license_url": "https://github.com/garythung/trashnet/blob/master/LICENSE",
+  "dataset_distribution": "author-published dataset-resized.zip",
+  "classroom_dataset_history": "Pending student confirmation",
+  "decoded_images": 2527,
+  "corrupted_images": 0,
+  "exact_pairs": 3,
+  "near_pairs": 56,
+  "exact_duplicates_removed": 0,
+  "conflicting_group_images_quarantined": 6,
+  "near_duplicate_thresholds": {
+    "max_dhash_distance": 5,
+    "max_rgb_mean_difference": 0.045
+  },
+  "split_seed": 524,
+  "full_group_targets": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  }
+}

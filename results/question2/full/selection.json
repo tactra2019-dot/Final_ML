@@ -1,0 +1,65 @@
+{
+  "mode": "full",
+  "selected_architecture": "basic",
+  "selected_cnn": "augmentation",
+  "representative_seed": 17,
+  "seed_policy": "first configured seed fixed before validation",
+  "cnn_ranking": "mean validation macro F1 descending, then cross-entropy ascending",
+  "traditional_ranking": "validation macro F1 descending, then accuracy descending",
+  "holdout_policy": "evaluate frozen representatives of all three architectures, both augmentation variants, and both validation-selected traditional models",
+  "preprocessing": {
+    "classes": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ],
+    "image_size": 128,
+    "resize": "Pillow bilinear RGB with EXIF orientation",
+    "normalization": "Rescaling in saved CNN",
+    "hog": {
+      "image_size": 96,
+      "orientations": 9,
+      "pixels_per_cell": [
+        12,
+        12
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ]
+    }
+  },
+  "frozen_models": {
+    "basic": {
+      "path": "models/question2/full/basic_seed17.keras",
+      "sha256": "dd97ba2c4cfa13b7e2786d66887016ea63c82192e3cb95bca644165bfbf8f138"
+    },
+    "deep": {
+      "path": "models/question2/full/deep_seed17.keras",
+      "sha256": "31a761bd68a3c74df4521a15203602320be006022d803eb1fa54812c1cd5c508"
+    },
+    "regularized": {
+      "path": "models/question2/full/regularized_seed17.keras",
+      "sha256": "dddacf532aead3987e87bb7b2ec00c042eea8c2a6e7c0cb17f7a5cd82431af06"
+    },
+    "augmentation": {
+      "path": "models/question2/full/augmentation_seed17.keras",
+      "sha256": "842c90840e3e252ebd2e0fb64356c82134a59d7f33202340baf29e00aa937c8f"
+    },
+    "augmentation_schedule": {
+      "path": "models/question2/full/augmentation_schedule_seed17.keras",
+      "sha256": "f6f66aae6cbe8a4aa5b53603fb7e512f143cf496cd47da863fe198d1f99f3999"
+    },
+    "svm": {
+      "path": "models/question2/full/svm_10.joblib",
+      "sha256": "36d4be4857b9d1b29765d5fbfecd5781b2bc2df4d957520ec97e43d178236ec7"
+    },
+    "random_forest": {
+      "path": "models/question2/full/random_forest_1.joblib",
+      "sha256": "e45cc5428a6eb5c05be305af9e0a5c31df13a9c1208cd75d8862b02813a6baa2"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.885,
+  "macro_precision": 0.8875095746812619,
+  "macro_recall": 0.8850280297928776,
+  "macro_f1": 0.8839190719035177,
+  "weighted_f1": 0.8845995771807086,
+  "cross_entropy": 0.40671551693353103,
+  "model": "momentum",
+  "split": "development_quick_holdout",
+  "seed": 17,
+  "inference_ms_per_sample": 0.025551833289985854,
+  "inference_batch_size": 128,
+  "samples": 600
+}

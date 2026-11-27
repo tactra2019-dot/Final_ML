@@ -1,0 +1,48 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795770152.921853   12624 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795770156.574226   12624 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+Resumed optimizer_sgd_seed17
+Resumed optimizer_sgd_seed31
+Resumed optimizer_sgd_seed53
+Resumed optimizer_momentum_seed17
+Resumed optimizer_momentum_seed31
+Resumed optimizer_momentum_seed53
+Resumed optimizer_rmsprop_seed17
+Resumed optimizer_rmsprop_seed31
+Resumed optimizer_rmsprop_seed53
+Resumed optimizer_adam_seed17
+Resumed optimizer_adam_seed31
+Resumed optimizer_adam_seed53
+Resumed regularization_baseline_seed17
+Resumed regularization_baseline_seed31
+Resumed regularization_baseline_seed53
+Resumed regularization_l1_seed17
+Resumed regularization_l1_seed31
+Resumed regularization_l1_seed53
+Resumed regularization_l2_seed17
+Resumed regularization_l2_seed31
+Resumed regularization_l2_seed53
+Resumed regularization_dropout_seed17
+Resumed regularization_dropout_seed31
+Resumed regularization_dropout_seed53
+Resumed regularization_early_stopping_seed17
+Resumed regularization_early_stopping_seed31
+Resumed regularization_early_stopping_seed53
+Question 1 full: rmsprop accuracy 0.9761
+Resumed basic_seed17
+Resumed basic_seed31
+Resumed deep_seed17
+Resumed deep_seed31
+Resumed regularized_seed17
+Resumed regularized_seed31
+Resumed augmentation_seed17
+Resumed augmentation_seed31
+Resumed augmentation_schedule_seed17
+Resumed augmentation_schedule_seed31
+Resumed svm_1
+Resumed svm_10
+Resumed random_forest_1
+Resumed random_forest_3
+Question 2 full: augmentation accuracy 0.6693, macro F1 0.6137

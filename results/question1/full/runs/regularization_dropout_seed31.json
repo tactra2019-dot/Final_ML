@@ -1,0 +1,64 @@
+{
+  "signature": "4c470db60cdf687c8f96645a28b7cf3d04792b01db50f219f6ad9234679c6c9e",
+  "settings": {
+    "name": "regularization_dropout",
+    "seed": 31,
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "implementation": 1,
+    "data_signature": "fdd64aa0f5d11ab046d11b1cac1ced50960f489e916dd0b6e3f9d5d2fbe1dea1",
+    "batch": 128,
+    "epochs": 30,
+    "optimizer": "rmsprop",
+    "optimizer_parameters": {
+      "learning_rate": 0.001,
+      "rho": 0.9,
+      "epsilon": 1e-07
+    },
+    "hidden": [
+      128,
+      64
+    ],
+    "regularization": "dropout",
+    "l1": 0.0005,
+    "l2": 0.0005,
+    "dropout": 0.35,
+    "early_stopping_patience": null,
+    "initialization": "shared Glorot uniform weights for each seed",
+    "checkpoint": "minimum validation objective loss"
+  },
+  "files": [
+    "45816be7a93e032896a3941179cdd4aea86f01cf5e6a4ca7408b0b87d49673d9",
+    "ab363d014aab0f6ec768a3669ab217db8e233d3ef1bcc571a927bc97ef01c132"
+  ],
+  "metrics": {
+    "model": "regularization_dropout",
+    "seed": 31,
+    "parameters": 109386,
+    "training_seconds": 7.395029000006616,
+    "training_device": "CPU",
+    "best_epoch": 23,
+    "epochs_trained": 30,
+    "train_loss": 0.13787081837654114,
+    "validation_loss": 0.22341077029705048,
+    "last_train_loss": 0.10377876460552216,
+    "last_validation_loss": 0.24113652110099792,
+    "last_train_accuracy": 0.9667500257492065,
+    "last_validation_accuracy": 0.9398333430290222,
+    "generalization_gap": 0.049833333333333285,
+    "last_generalization_gap": 0.026916682720184326,
+    "initial_weights_sha256": "7a66262e68d308667b599ff28e761a9e7e64a3d865d2693ebfe550bd1051728f",
+    "train_accuracy": 0.989,
+    "train_macro_precision": 0.988995440119935,
+    "train_macro_recall": 0.9889543465456399,
+    "train_macro_f1": 0.988943403063201,
+    "train_weighted_f1": 0.9889962668474452,
+    "train_cross_entropy": 0.04134500029394752,
+    "validation_accuracy": 0.9391666666666667,
+    "validation_macro_precision": 0.9384414624798071,
+    "validation_macro_recall": 0.9383419451663164,
+    "validation_macro_f1": 0.9382913670265408,
+    "validation_weighted_f1": 0.9390673768802218,
+    "validation_cross_entropy": 0.22341073876699882
+  }
+}

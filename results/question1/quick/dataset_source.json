@@ -1,0 +1,16 @@
+{
+  "url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+  "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "source_shape": [
+    60000,
+    28,
+    28
+  ],
+  "model_features": 784,
+  "pixel_range": [
+    0,
+    1
+  ],
+  "split_seed": 524,
+  "regularization_subset_nested_in_train": true
+}

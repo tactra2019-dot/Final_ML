@@ -1,0 +1,26 @@
+{
+  "category": "cardboard",
+  "confidence": 0.9912927746772766,
+  "probabilities": {
+    "cardboard": 0.9912927746772766,
+    "glass": 0.002948547014966607,
+    "metal": 9.941460302798077e-05,
+    "paper": 5.053938366472721e-05,
+    "plastic": 0.005522639025002718,
+    "trash": 8.618407446192577e-05
+  },
+  "top_3": [
+    {
+      "category": "cardboard",
+      "probability": 0.9912927746772766
+    },
+    {
+      "category": "plastic",
+      "probability": 0.005522639025002718
+    },
+    {
+      "category": "glass",
+      "probability": 0.002948547014966607
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795767474.635642    9536 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795767488.081913    9536 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:From D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+Training optimizer_sgd_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  optimizer_sgd_seed17 01: val loss 1.0834, accuracy 0.6730
+  optimizer_sgd_seed17 02: val loss 0.6616, accuracy 0.7970
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training optimizer_momentum_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  optimizer_momentum_seed17 01: val loss 0.6296, accuracy 0.7870
+  optimizer_momentum_seed17 02: val loss 0.4076, accuracy 0.8770
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training optimizer_rmsprop_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  optimizer_rmsprop_seed17 01: val loss 0.7062, accuracy 0.7900
+  optimizer_rmsprop_seed17 02: val loss 0.4597, accuracy 0.8730
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training optimizer_adam_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  optimizer_adam_seed17 01: val loss 0.7214, accuracy 0.8100
+  optimizer_adam_seed17 02: val loss 0.4360, accuracy 0.8760
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training regularization_baseline_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  regularization_baseline_seed17 01: val loss 1.7425, accuracy 0.5170
+  regularization_baseline_seed17 02: val loss 0.8556, accuracy 0.7600
+  regularization_baseline_seed17 03: val loss 0.6294, accuracy 0.7960
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training regularization_l1_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  regularization_l1_seed17 01: val loss 4.1151, accuracy 0.5170
+  regularization_l1_seed17 02: val loss 3.1774, accuracy 0.7650
+  regularization_l1_seed17 03: val loss 2.8801, accuracy 0.7980
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training regularization_l2_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  regularization_l2_seed17 01: val loss 1.8974, accuracy 0.5160
+  regularization_l2_seed17 02: val loss 1.0145, accuracy 0.7630
+  regularization_l2_seed17 03: val loss 0.7873, accuracy 0.7970
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training regularization_dropout_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  regularization_dropout_seed17 01: val loss 1.8742, accuracy 0.5100
+  regularization_dropout_seed17 02: val loss 1.1462, accuracy 0.7030
+  regularization_dropout_seed17 03: val loss 0.7643, accuracy 0.7850
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training regularization_early_stopping_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  regularization_early_stopping_seed17 01: val loss 1.7425, accuracy 0.5170
+  regularization_early_stopping_seed17 02: val loss 0.8556, accuracy 0.7600
+  regularization_early_stopping_seed17 03: val loss 0.6294, accuracy 0.7960
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Question 1 quick: momentum accuracy 0.8850
+Validating TrashNet images and duplicate groups
+Training basic_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  basic_seed17 01: val loss 1.7384, accuracy 0.2550
+  basic_seed17 02: val loss 1.6780, accuracy 0.2718
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training deep_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  deep_seed17 01: val loss 1.7229, accuracy 0.2349
+  deep_seed17 02: val loss 1.7126, accuracy 0.2349
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training regularized_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  regularized_seed17 01: val loss 1.7504, accuracy 0.1980
+  regularized_seed17 02: val loss 1.7582, accuracy 0.1980
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training augmentation_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  augmentation_seed17 01: val loss 1.7397, accuracy 0.2349
+  augmentation_seed17 02: val loss 1.7125, accuracy 0.2416
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training augmentation_schedule_seed17
+D:\FINAL_ML\.venv312\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+  augmentation_schedule_seed17 01: val loss 1.7397, accuracy 0.2349
+  augmentation_schedule_seed17 02: val loss 1.7125, accuracy 0.2416
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Training svm_1
+Training svm_10
+Training random_forest_1
+Training random_forest_3
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+D:\FINAL_ML\.venv312\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+Question 2 quick: basic accuracy 0.2884, macro F1 0.1376

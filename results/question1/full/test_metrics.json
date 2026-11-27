@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.9761,
+  "macro_precision": 0.9763136561260441,
+  "macro_recall": 0.9759913894067509,
+  "macro_f1": 0.9760690479026953,
+  "weighted_f1": 0.9761326609975794,
+  "cross_entropy": 0.07806264983418994,
+  "model": "rmsprop",
+  "split": "official_mnist_test",
+  "seed": 17,
+  "inference_ms_per_sample": 0.02236918000271544,
+  "inference_batch_size": 128,
+  "samples": 10000
+}

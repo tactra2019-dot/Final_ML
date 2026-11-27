@@ -1,0 +1,19 @@
+{
+  "mode": "full",
+  "validation_ranking": "mean validation accuracy descending, then data cross-entropy ascending",
+  "checkpoint": "minimum validation objective loss; L1/L2 objective includes penalty",
+  "representative_seed": 17,
+  "seed_policy": "first configured seed fixed before validation",
+  "optimizer": "rmsprop",
+  "regularization": "dropout",
+  "frozen_models": {
+    "main": {
+      "path": "models/question1/full/optimizer_rmsprop_seed17.keras",
+      "sha256": "3acd288fd3ab88679f63558b085879e3d0c3d9cf088d8ff869c25aeb712ad7b0"
+    },
+    "regularization": {
+      "path": "models/question1/full/regularization_dropout_seed17.keras",
+      "sha256": "dcaf33495510203e439f243c8890130cd500a6bba61faf04014f7f8e63b514e4"
+    }
+  }
+}

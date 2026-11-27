@@ -1,0 +1,30 @@
+{
+  "optimizer_demonstrations": [
+    "adam",
+    "batch_gd",
+    "mini_batch_sgd",
+    "momentum",
+    "rmsprop",
+    "sgd"
+  ],
+  "question1": {
+    "checkpoints_replayed": 27,
+    "train": 54000,
+    "validation": 6000,
+    "test": 10000,
+    "cross_partition_exact_pixel_matches": 0,
+    "winner": "rmsprop",
+    "regularization_winner": "dropout"
+  },
+  "question2": {
+    "checkpoints_replayed": 14,
+    "splits": {
+      "train": 1761,
+      "validation": 376,
+      "test": 384
+    },
+    "identical_test_ids_across_models": 7,
+    "winner": "augmentation"
+  },
+  "csv_files_parsed": 83
+}

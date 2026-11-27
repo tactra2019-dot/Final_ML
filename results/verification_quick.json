@@ -1,0 +1,13 @@
+{
+  "question1": {
+    "committed_training_runs": 9,
+    "validated_pngs": 11,
+    "evaluation_samples": 600
+  },
+  "question2": {
+    "committed_training_runs": 9,
+    "validated_pngs": 16,
+    "evaluation_samples_per_model": 267,
+    "evaluated_models": 7
+  }
+}

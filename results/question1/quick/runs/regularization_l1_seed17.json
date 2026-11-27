@@ -1,0 +1,62 @@
+{
+  "signature": "985943db6ea5326521bbf10869975473182d0b30e9f066a50d65856402a4ca87",
+  "settings": {
+    "name": "regularization_l1",
+    "seed": 17,
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "implementation": 1,
+    "data_signature": "3a69489f6c0e7a02cc5f2c9f701f1a0122e2b903ff95ee1238b03e4637ef6986",
+    "batch": 128,
+    "epochs": 3,
+    "optimizer": "momentum",
+    "optimizer_parameters": {
+      "learning_rate": 0.05,
+      "momentum": 0.9
+    },
+    "hidden": [
+      128,
+      64
+    ],
+    "regularization": "l1",
+    "l1": 0.0005,
+    "l2": 0.0005,
+    "dropout": 0.35,
+    "early_stopping_patience": null,
+    "initialization": "shared Glorot uniform weights for each seed",
+    "checkpoint": "minimum validation objective loss"
+  },
+  "files": [
+    "baef20528b9745edfd34bbc66d26043401ef59017ce25912baa1dfcf684d7a2d",
+    "5676380979a583787741d0ac3ebd79649f45244547259d93c65037b7442ccccd"
+  ],
+  "metrics": {
+    "model": "regularization_l1",
+    "seed": 17,
+    "parameters": 109386,
+    "training_seconds": 1.7765713999979198,
+    "best_epoch": 3,
+    "epochs_trained": 3,
+    "train_loss": 2.925635576248169,
+    "validation_loss": 2.880133867263794,
+    "last_train_loss": 2.925635576248169,
+    "last_validation_loss": 2.880133867263794,
+    "last_train_accuracy": 0.8149999976158142,
+    "last_validation_accuracy": 0.7979999780654907,
+    "generalization_gap": 0.028999999999999915,
+    "last_generalization_gap": 0.017000019550323486,
+    "initial_weights_sha256": "600a4c04a271d4507eb5277aff125858b11fdf7a08d67a4af681fe8997870844",
+    "train_accuracy": 0.827,
+    "train_macro_precision": 0.8397871695934063,
+    "train_macro_recall": 0.8232163216844677,
+    "train_macro_f1": 0.8218519210714618,
+    "train_weighted_f1": 0.8253766195958064,
+    "train_cross_entropy": 0.5155405004363965,
+    "validation_accuracy": 0.798,
+    "validation_macro_precision": 0.8158263751925887,
+    "validation_macro_recall": 0.7929406656445771,
+    "validation_macro_f1": 0.7900494824709765,
+    "validation_weighted_f1": 0.7943452879963454,
+    "validation_cross_entropy": 0.6290492903705138
+  }
+}

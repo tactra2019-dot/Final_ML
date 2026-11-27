@@ -1,0 +1,10 @@
+Initializing TensorFlow with CUDA library paths
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795769569.795033     461 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+TensorFlow devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU'), PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+I0000 00:00:1795769646.514161     461 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 3617 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 6GB Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+I0000 00:00:1795769661.178022     494 cuda_dnn.cc:461] Loaded cuDNN version 92801
+Compute tensor device: /job:localhost/replica:0/task:0/device:GPU:0
+Four training batches finite: True
+Seconds per batch: 0.1616585467500009

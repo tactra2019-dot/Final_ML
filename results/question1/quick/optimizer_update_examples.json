@@ -1,0 +1,177 @@
+{
+  "loss": "mean of 0.5 * (weight * x - y)^2",
+  "x": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "y": [
+    2.0,
+    3.0,
+    5.0,
+    7.0
+  ],
+  "learning_rate": 0.05,
+  "momentum": 0.9,
+  "rho": 0.9,
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "epsilon": 1e-08,
+  "updates": {
+    "batch_gd": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "previous_weight": 0.5,
+        "gradient": -9.0,
+        "updated_weight": 0.95,
+        "state": {}
+      },
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "previous_weight": 0.95,
+        "gradient": -5.625,
+        "updated_weight": 1.23125,
+        "state": {}
+      }
+    ],
+    "sgd": [
+      {
+        "indices": [
+          0
+        ],
+        "previous_weight": 0.5,
+        "gradient": -1.5,
+        "updated_weight": 0.575,
+        "state": {}
+      },
+      {
+        "indices": [
+          1
+        ],
+        "previous_weight": 0.575,
+        "gradient": -3.7,
+        "updated_weight": 0.76,
+        "state": {}
+      }
+    ],
+    "mini_batch_sgd": [
+      {
+        "indices": [
+          0,
+          1
+        ],
+        "previous_weight": 0.5,
+        "gradient": -2.75,
+        "updated_weight": 0.6375,
+        "state": {}
+      },
+      {
+        "indices": [
+          2,
+          3
+        ],
+        "previous_weight": 0.6375,
+        "gradient": -13.53125,
+        "updated_weight": 1.3140625,
+        "state": {}
+      }
+    ],
+    "momentum": [
+      {
+        "indices": [
+          0,
+          1
+        ],
+        "previous_weight": 0.5,
+        "gradient": -2.75,
+        "updated_weight": 0.6375,
+        "state": {
+          "velocity": 0.1375
+        }
+      },
+      {
+        "indices": [
+          2,
+          3
+        ],
+        "previous_weight": 0.6375,
+        "gradient": -13.53125,
+        "updated_weight": 1.4378125000000002,
+        "state": {
+          "velocity": 0.8003125000000001
+        }
+      }
+    ],
+    "rmsprop": [
+      {
+        "indices": [
+          0,
+          1
+        ],
+        "previous_weight": 0.5,
+        "gradient": -2.75,
+        "updated_weight": 0.658113881963038,
+        "state": {
+          "mean_square": 0.7562499999999999
+        }
+      },
+      {
+        "indices": [
+          2,
+          3
+        ],
+        "previous_weight": 0.658113881963038,
+        "gradient": -13.273576475462026,
+        "updated_weight": 0.8132594727649425,
+        "state": {
+          "mean_square": 18.299408244993884
+        }
+      }
+    ],
+    "adam": [
+      {
+        "indices": [
+          0,
+          1
+        ],
+        "previous_weight": 0.5,
+        "gradient": -2.75,
+        "updated_weight": 0.5499999998181818,
+        "state": {
+          "t": 1,
+          "mean": -0.2749999999999999,
+          "square": 0.007562500000000007,
+          "corrected_mean": -2.7499999999999996,
+          "corrected_square": 7.5625
+        }
+      },
+      {
+        "indices": [
+          2,
+          3
+        ],
+        "previous_weight": 0.5499999998181818,
+        "gradient": -14.625000002272728,
+        "updated_weight": 0.5927548530001473,
+        "state": {
+          "t": 2,
+          "mean": -1.7100000002272724,
+          "square": 0.2214455625664775,
+          "corrected_mean": -9.000000001196174,
+          "corrected_square": 110.77817036842445
+        }
+      }
+    ]
+  }
+}

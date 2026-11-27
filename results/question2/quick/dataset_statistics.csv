@@ -1,0 +1,7 @@
+label,original_valid,excluded,quick_holdout,train,unused,validation
+cardboard,403,0,42,58,255,48
+glass,501,3,51,71,317,59
+metal,410,1,43,60,258,48
+paper,594,0,67,84,373,70
+plastic,482,2,50,71,302,57
+trash,137,0,14,20,87,16

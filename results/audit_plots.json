@@ -1,0 +1,5 @@
+{
+  "learning_curves_pixel_matched": 4,
+  "confusion_matrices_pixel_matched": 9,
+  "trashnet_error_gallery_pixel_matched": 1
+}

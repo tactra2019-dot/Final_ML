@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.6692708333333334,
+  "macro_precision": 0.6937586217282612,
+  "macro_recall": 0.6606393657033173,
+  "macro_f1": 0.67038422338478,
+  "weighted_f1": 0.6661569058627911,
+  "split": "trashnet_test",
+  "model": "svm",
+  "family": "traditional",
+  "parameters": null,
+  "training_seconds": 3.900561699992977,
+  "inference_ms_per_sample": 1.7429744790812645,
+  "inference_protocol": {
+    "batch_size": 384,
+    "input": "precomputed HOG and RGB histogram vectors"
+  },
+  "feature_extraction_ms_per_sample": 3.390639843776929,
+  "samples": 384
+}

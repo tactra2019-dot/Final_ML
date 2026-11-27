@@ -1,0 +1,19 @@
+{
+  "mode": "quick",
+  "validation_ranking": "mean validation accuracy descending, then data cross-entropy ascending",
+  "checkpoint": "minimum validation objective loss; L1/L2 objective includes penalty",
+  "representative_seed": 17,
+  "seed_policy": "first configured seed fixed before validation",
+  "optimizer": "momentum",
+  "regularization": "l1",
+  "frozen_models": {
+    "main": {
+      "path": "models/question1/quick/optimizer_momentum_seed17.keras",
+      "sha256": "9a035f0e19274f48cdf87567663847ee147caf53b00966759c45dcbc50921749"
+    },
+    "regularization": {
+      "path": "models/question1/quick/regularization_l1_seed17.keras",
+      "sha256": "5676380979a583787741d0ac3ebd79649f45244547259d93c65037b7442ccccd"
+    }
+  }
+}
